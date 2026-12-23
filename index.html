@@ -35,15 +35,8 @@
   </section>
 
   <section id="live">
-    <h2>Live now</h2>
+    <h2>Club Portals</h2>
     <p class="lede">Every site below is up and running. Click through to use it.</p>
-
-    <div class="chips" role="group" aria-label="Filter sites">
-      <button class="chip" aria-pressed="true" data-f="all">All</button>
-      <button class="chip" aria-pressed="false" data-f="github">GitHub Pages</button>
-      <button class="chip" aria-pressed="false" data-f="run">Cloud Run</button>
-      <button class="chip" aria-pressed="false" data-f="firebase">Firebase</button>
-    </div>
 
     <div class="grid" id="grid">
 
@@ -133,13 +126,6 @@
 
 <script>
 (function(){
-  var cards=[].slice.call(document.querySelectorAll('#grid .card'));
-  document.querySelectorAll('.chip').forEach(function(b){
-    b.addEventListener('click',function(){
-      document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-      cards.forEach(function(c){c.hidden=b.dataset.f!=='all'&&c.dataset.p!==b.dataset.f});
-    });
-  });
   document.getElementById('yr').textContent=new Date().getFullYear();
 })();
 </script>
